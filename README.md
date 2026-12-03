@@ -1,4 +1,9 @@
-# Smart-Finance-LSTM
+# Smart Finance LSTM: Expense Forecasting and Anomaly Detection
+
+<!-- overview -->
+**A personal finance web app that forecasts next-month spending with LSTM networks**, flags unusual expenses and recommends budget changes. Python, Flask, TensorFlow/Keras and scikit-learn. Pre-trained models and a demo mode are included.
+
+<!-- /overview -->
 
 A Flask-based personal finance web application that uses **LSTM (Long Short-Term Memory)** neural networks to predict future monthly expenses by category, detect spending anomalies, and provide personalised financial recommendations.
 
@@ -196,3 +201,22 @@ Key settings are defined in `project_utilities.py` and `smartfinance.py` under t
 
 This project is licensed under the terms of the [LICENSE](LICENSE) file included in the repository.
 
+## FAQ
+
+### What does it predict?
+
+Next-month spending in seven expense categories.
+
+### Which models are compared?
+
+LSTM, GRU, SimpleRNN and Random Forest.
+
+### Can I use my own data?
+
+Yes. Upload a CSV with Date, Category and Amount columns.
+
+## Author
+
+Built by **[Rugved Rajesh Chandekar](https://rugved.me/)** ([@Rugvedrc](https://github.com/Rugvedrc)), AI/ML and backend engineer in Bengaluru, India.
+
+[Website](https://rugved.me/) · [LinkedIn](https://linkedin.com/in/rugvedchandekar) · [Google Scholar](https://scholar.google.co.in/citations?user=ujRXbHoAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-4584-0541)
